@@ -10,7 +10,7 @@ tool (
 require (
 	github.com/charmbracelet/log v0.4.2
 	github.com/onsi/ginkgo/v2 v2.40.0
-	github.com/onsi/gomega v1.47.2
+	github.com/onsi/gomega v1.47.8
 	github.com/patrickmn/go-cache v2.1.0+incompatible
 	github.com/spf13/pflag v1.1.0
 	github.com/unmango/go v0.16.6
